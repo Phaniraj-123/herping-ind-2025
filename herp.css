@@ -89,6 +89,7 @@
 
 .sidebar nav a:hover {
   background: #41ac13;
+  transition: 0.4s;
 }
 
 /* Show sidebar when checkbox is checked */
@@ -111,7 +112,7 @@
 
 .above ul :hover{
     color: white;
-
+    transition: 0.6s;
 }
 
 
