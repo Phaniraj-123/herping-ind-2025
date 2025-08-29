@@ -18,3 +18,9 @@ prevBtn.addEventListener('click', () => {
   index = (index - 1 + slides.length) % slides.length;
   updateCarousel();
 });
+
+
+
+ const input = document.getElementById("myInput");
+  input.focus(0);                     
+  input.setSelectionRange(1, 0); 
